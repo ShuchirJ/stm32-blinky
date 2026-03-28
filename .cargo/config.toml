@@ -3,6 +3,3 @@ target = "thumbv6m-none-eabi"
 
 [target.thumbv6m-none-eabi]
 runner = "probe-rs run --chip STM32F072R8Tx"
-
-[alias]
-dfu-flash = ["cmd", "/C", "dfu-flash.bat"]
