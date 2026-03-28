@@ -29,6 +29,7 @@ cortex-m-rt = "0.7.5"
 opt-level = "s"   # optimize for size instead of speed
 lto = true        # link-time optimization removes dead code more aggressively
 codegen-units = 1 # needed for LTO to work well
+debug = 2
 
 [package.metadata.embassy]
 build = [
